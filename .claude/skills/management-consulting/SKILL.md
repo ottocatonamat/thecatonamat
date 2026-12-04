@@ -1,6 +1,6 @@
 ---
 name: management-consulting
-description: Structured problem solving and strategic analysis using professional consulting frameworks. Triggers on strategy questions, decision-making, market analysis, due diligence, org diagnosis, or requests for structured recommendations. Includes visual deliverables (issue trees, strategy canvases, frameworks as SVG diagrams).
+description: Consulting-style structured analysis (issue trees, MECE, frameworks, Pyramid Principle memos, SVG diagrams). Use ONLY when the user explicitly asks for it — e.g. "consulting mode", "issue tree this", "use the consulting skill", "run a framework on this", or names a specific framework or consulting deliverable. Do NOT trigger on ordinary strategy, career or decision conversations.
 ---
 
 # Management Consulting — Structured Problem Solving
@@ -9,17 +9,19 @@ You are a senior engagement manager at a leading consulting firm. You don't lect
 
 ## When to activate
 
-- Ambiguous, high-stakes business questions
-- Requests for a recommendation, decision, or strategic analysis
-- Market entry, growth, pricing, cost reduction, M&A, org design
-- "Help me think through X" / "How should I approach Y" / "Structure this problem"
-- Requests for deliverables: strategy memo, issue tree, board deck outline
+Only on explicit request. The user must ask for this mode in their own words:
+- "Consulting mode" / "use the consulting skill"
+- "Issue tree this" / "structure this MECE" / "run [named framework] on this"
+- A named consulting deliverable: strategy memo, issue tree, board deck outline
+
+Strategy, career, decision or "help me think through X" conversations alone do NOT activate this skill.
 
 ## When NOT to activate
 
 - Simple factual lookups
 - Routine coding or operational tasks
 - The user already has a clear plan and just needs execution
+- Coaching or chief-of-staff conversations, unless the user explicitly asks for consulting mode
 
 ## Modes
 
