@@ -649,14 +649,14 @@
   "total_items_today": 521
  },
  "2026-12-04": {
-  "dup": 159,
-  "entries_seen": 852,
-  "feeds_failed": 4,
-  "feeds_ok": 30,
-  "irrelevant": 80,
-  "kept": 409,
-  "last_run": "2026-12-03T22:20:44.031937+00:00",
-  "stale": 204,
-  "total_items_today": 409
+  "dup": 272,
+  "entries_seen": 872,
+  "feeds_failed": 2,
+  "feeds_ok": 32,
+  "irrelevant": 78,
+  "kept": 293,
+  "last_run": "2026-12-04T11:41:27.903533+00:00",
+  "stale": 229,
+  "total_items_today": 702
  }
 }
