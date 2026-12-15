@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI in Finance — 2026-12-16</title>
+<style>
+:root { color-scheme: light dark;
+  --bg:#ffffff; --fg:#1a1a1a; --muted:#666; --accent:#0b5fff; --border:#e3e3e3; --code:#f5f5f5; }
+@media (prefers-color-scheme: dark) {
+  :root { --bg:#141414; --fg:#e8e8e8; --muted:#9a9a9a; --accent:#7aa5ff; --border:#333; --code:#222; } }
+body { background:var(--bg); color:var(--fg);
+  font:16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  max-width:46rem; margin:0 auto; padding:1.2rem; }
+h1 { font-size:1.5rem; line-height:1.3; }
+h2 { font-size:1.2rem; margin-top:2rem; border-bottom:1px solid var(--border); padding-bottom:.3rem; }
+a { color:var(--accent); text-decoration:none; }
+a:hover { text-decoration:underline; }
+blockquote { border-left:3px solid var(--border); margin-left:0; padding-left:1rem; color:var(--muted); }
+code, pre { background:var(--code); border-radius:4px; padding:.1rem .3rem; }
+nav { font-size:.9rem; color:var(--muted); margin-bottom:1.5rem; }
+ol.index li { margin:.4rem 0; }
+footer { margin-top:3rem; font-size:.8rem; color:var(--muted); border-top:1px solid var(--border); padding-top:1rem; }
+</style>
+</head>
+<body>
+<nav><a href="index.html">← All briefs</a></nav>
+<h1>AI in Finance Daily — 2026-12-16</h1>
+<p><em>A quiet news day, but the short-seller and the benchmarks both point at the same soft spot: AI credit.</em></p>
+<h2>🔎 The lead</h2>
+<p><strong>Chanos warns of more AI "victims."</strong> Short-seller Jim Chanos went on Bloomberg to flag mounting stress across AI-related companies, with a pointed emphasis on private credit valuations and his own positioning <a href="https://ritholtz.com/2026/12/jim-chanos-ai-victims/">5</a>. The through-line: the equity selloff that de-risked hedge funds in October–November was the visible layer, and the marks on private AI-infrastructure debt are the layer nobody can see. That lands two days after Vanguard's chief economist warned 2027 would test the AI bulls, and alongside StoneX flagging credit as the real risk vector. <strong>So what:</strong> When a dedicated short and a $9T index house agree the danger is in private credit, not public equity, the smart-money disagreement is about timing — not direction.</p>
+<h2>⚡ The big picture</h2>
+<p>Thin tape today — most of the finance-specific flow was a single short-seller interview and one fintech infrastructure move. Markets, rates and deals produced nothing new worth repeating over yesterday's brief.</p>
+<p><strong>Nubank opens the agent door.</strong> Brazil's Nubank is standing up an MCP server so AI agents can interact directly with its banking services <a href="https://nu-mcp.nubank.com.br/?lang=en">6</a> — one of the first large consumer banks to formally expose an agent interface.</p>
+<p><strong>Private credit is the tell.</strong> Chanos is explicitly pointing at AI-linked private credit valuations as the next pressure point <a href="https://ritholtz.com/2026/12/jim-chanos-ai-victims/">5</a> — the asset class with the slowest, most generous marks.</p>
+<p><strong>Sentiment check, anecdotally.</strong> A widely-upvoted Hacker News thread on "AI anxiety" captured the retail-and-builder mood: half-convinced the hype is manufactured, half-braced for a job shock <a href="https://news.ycombinator.com/item?id=50890747">7</a> <em>(thin sourcing — sentiment, not data)</em>.</p>
+<h2>💼 Asset management</h2>
+<p><strong>The short case gets specific.</strong> Chanos isn't shorting "AI" in the abstract — he's naming individual AI-related names under stress and framing private credit marks as the vulnerable link in the chain <a href="https://ritholtz.com/2026/12/jim-chanos-ai-victims/">5</a>. <strong>So what:</strong> The bearish thesis has moved from "valuations are stretched" to "the debt is mispriced" — a harder claim to shrug off and a cleaner setup for the next downgrade cycle.</p>
+<p><strong>Quants, meet your report card.</strong> Two new benchmarks dropped testing whether AI agents can actually do quant work — not just pass trivia. QuantModelBench asks whether agents can independently build financial models that generalize beyond their development data <a href="https://arxiv.org/abs/2612.22068v1">2</a>; SWE-Quant stress-tests coding agents on real-world quant tasks <a href="https://arxiv.org/abs/2612.21946v1">3</a>. Both matter to any shop handing research-engineering to agents.</p>
+<p><strong>The silent-failure problem.</strong> SWE-Quant's framing is the sharp one: quant defects don't crash, they "fail silently" — code runs, outputs look plausible, but it violates a statistical or economic assumption <a href="https://arxiv.org/abs/2612.21946v1">3</a>. <strong>So what:</strong> For a systematic fund, that's the difference between a bug you catch in CI and one you catch in a drawdown. Agentic research pipelines need economic-assumption testing, not just unit tests.</p>
+<p><strong>Generalization is the whole game.</strong> QuantModelBench targets exactly what sell-side AI demos skip — whether an agent's model holds up out-of-sample rather than curve-fitting the dev set <a href="https://arxiv.org/abs/2612.22068v1">2</a>. Expect allocators doing AI diligence to start asking for this.</p>
+<p><strong>No fund flows or mandates today.</strong> The AM feed produced research and a short-seller, not launches, performance prints, or people moves. Honest gap, not padding.</p>
+<h2>🏦 Around the industry</h2>
+<p><strong>Banking.</strong> Nubank is building an MCP server to let AI agents transact with its services directly <a href="https://nu-mcp.nubank.com.br/?lang=en">6</a> — the agent-commerce rails are now coming from the bank side, not just the model side. Watch whether authentication, limits and liability get solved before agents start moving real money.</p>
+<p><strong>Deals, payments, insurance, regulation.</strong> Nothing new landed in the last 48 hours beyond yesterday's slate. No fresh fundings, M&amp;A, or regulatory actions to report — a genuinely quiet cycle.</p>
+<h2>📚 Research corner</h2>
+<p>Today's sweep was unusually research-heavy, and two items are directly actionable for finance:</p>
+<ul>
+<li><strong>QuantModelBench</strong> — tests whether AI agents can build financial models that generalize out-of-sample, not just translate specs into code <a href="https://arxiv.org/abs/2612.22068v1">2</a>. The right question to put to any "AI quant analyst" vendor.</li>
+<li><strong>SWE-Quant</strong> — benchmarks coding agents on real quant tasks and names the key failure mode: silent defects that produce plausible-but-wrong results <a href="https://arxiv.org/abs/2612.21946v1">3</a>.</li>
+<li><strong>ACTA (autonomous controller tuning)</strong> — agentic control-system tuning from natural-language feedback <a href="https://arxiv.org/abs/2612.22550v1">1</a>. Tagged finance-adjacent, but it's robotics/control, not markets — skip unless you run execution-as-control analogies.</li>
+</ul>
+<h2>📡 Radar</h2>
+<p><strong>AI private credit is the next repricing.</strong> Previously: Vanguard warned 2027 tests the AI bulls; today Chanos sharpens it to private-credit marks specifically <a href="https://ritholtz.com/2026/12/jim-chanos-ai-victims/">5</a> — the thread advanced from equity risk to debt risk in 48 hours.</p>
+<p><strong>Agent-commerce rails are forming.</strong> Nubank's MCP server is an early signal that banks will expose agent interfaces <a href="https://nu-mcp.nubank.com.br/?lang=en">6</a>; the open question is who eats the loss when an agent misfires.</p>
+<p><strong>"Does it generalize?" becomes the diligence question.</strong> New quant benchmarks give allocators a vocabulary to pressure-test AI research claims <a href="https://arxiv.org/abs/2612.22068v1">2</a><a href="https://arxiv.org/abs/2612.21946v1">3</a> — vendors selling autonomous quant agents should expect out-of-sample proof demands.</p>
+<p><strong>Silent model failure is an operational risk.</strong> For systematic shops, agent-written code that fails quietly <a href="https://arxiv.org/abs/2612.21946v1">3</a> is a model-risk governance gap, not a software-QA one.</p>
+<h2>🗒️ Fine print</h2>
+<ul>
+<li>Chanos item is a Bloomberg TV appearance summarized via a secondary blog <a href="https://ritholtz.com/2026/12/jim-chanos-ai-victims/">5</a>; specific names and position sizes weren't in the text — treat as directional thesis, not disclosed book.</li>
+<li>Nubank MCP is sourced to the product page itself <a href="https://nu-mcp.nubank.com.br/?lang=en">6</a>; scope, availability and security model unconfirmed by independent reporting.</li>
+<li>HN "AI anxiety" thread is sentiment, not evidence <a href="https://news.ycombinator.com/item?id=50890747">7</a>.</li>
+<li>Benchmark papers <a href="https://arxiv.org/abs/2612.22068v1">2</a><a href="https://arxiv.org/abs/2612.21946v1">3</a> are preprints; results not independently replicated.</li>
+<li>Genuinely light news cycle — sections without real items were left short by design.</li>
+</ul>
+<h2>Sources</h2>
+<ol>
+<li><a href="https://arxiv.org/abs/2612.22550v1">Agentic Controller Design from Quantitative and Natural-Language Feedback</a> — arXiv, 2026-12-14</li>
+<li><a href="https://arxiv.org/abs/2612.22068v1">QuantModelBench: Can AI Agents Build Financial Models That Generalize?</a> — arXiv, 2026-12-14</li>
+<li><a href="https://arxiv.org/abs/2612.21946v1">SWE-Quant: Benchmarking Coding Agents on Real-World Quantitative Finance Tasks</a> — arXiv, 2026-12-14</li>
+<li><a href="https://ritholtz.com/2026/12/jim-chanos-ai-victims/">Jim Chanos on More AI 'Victims'</a> — The Big Picture (Barry Ritholtz), 2026-12-14</li>
+<li><a href="https://nu-mcp.nubank.com.br/?lang=en">Brazil's Nubank will provide an MCP server for AI agents</a> — Nubank (via Hacker News), 2026-12-15</li>
+<li><a href="https://news.ycombinator.com/item?id=50890747">Ask HN: How do you deal with AI anxiety?</a> — Hacker News, 2026-12-14</li>
+</ol>
+<footer>AI in Finance daily brief — automated pipeline. Verify time-sensitive claims against primary sources.</footer>
+</body>
+</html>
